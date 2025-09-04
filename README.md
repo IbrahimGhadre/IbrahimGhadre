@@ -1,4 +1,9 @@
-## Hi there 👋
+# Hi, I'm Ibrahim 👋  
+
+🎓 MSc in Biomedical Engineering – Digital Healthcare & Artificial Intelligence, Politecnico di Torino  
+💡 Passionate about AI for Healthcare, Computer Vision, and Mobile Deployment  
+🌍 Looking for opportunities in AI-driven medical technology  
+
 
 <!--
 **IbrahimGhadre/IbrahimGhadre** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
