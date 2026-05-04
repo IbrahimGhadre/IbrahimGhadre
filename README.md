@@ -1,8 +1,8 @@
 # Hi, I'm Ibrahim 👋  
 
 🎓 MSc in Biomedical Engineering – Digital Healthcare & Artificial Intelligence, Politecnico di Torino  
-💡 Passionate about AI for Healthcare, Computer Vision, and Mobile Deployment  
-🌍 Looking for opportunities in AI-driven medical technology  
+💡 Building at the intersection of AI and medicine 
+🌍 Open to collaborations in AI Health
 
 
 <!--
